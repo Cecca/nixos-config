@@ -265,6 +265,8 @@ in {
       rclone
       superhtml
       codegraph
+      bubblewrap # for sandboxing claude
+      socat
 
       # Gnome extentions
       gnomeExtensions.bing-wallpaper-changer
@@ -443,6 +445,7 @@ in {
     pkgs.nerd-fonts.fira-code
     pkgs.nerd-fonts.jetbrains-mono
     pkgs.nerd-fonts.symbols-only
+    pkgs.font-awesome
     pkgs.lato
     pkgs.fira
     pkgs.alegreya
