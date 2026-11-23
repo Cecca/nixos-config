@@ -220,6 +220,7 @@ in {
       zip
       unzip
       hexyl
+      hyperfine
       jetbrains-mono
       poppler-utils
       pandoc
