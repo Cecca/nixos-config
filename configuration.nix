@@ -5,7 +5,7 @@
   config,
   pkgs,
   keycounter,
-  noctalia,
+  # noctalia,
   ...
 }: let
   isolateConfigFile = pkgs.writeText "isolate-config.cf" ''
@@ -197,7 +197,6 @@ in {
       dropbox-cli
       # frescobaldi
       spotify
-      qbz
       zoom-us
       inkscape
       gnome-tweaks
@@ -400,7 +399,8 @@ in {
       # xdg-desktop-portal-hyprland
       hyprland-qt-support
       hyprls
-      noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+      # noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+      noctalia
       gpu-screen-recorder
     ]
     ++
@@ -438,9 +438,9 @@ in {
   #   };
   # };
 
-  virtualisation.virtualbox.host.enable = true;
-  virtualisation.virtualbox.host.enableExtensionPack = true;
-  users.extraGroups.vboxusers.members = ["matteo"];
+  # virtualisation.virtualbox.host.enable = true;
+  # virtualisation.virtualbox.host.enableExtensionPack = true;
+  # users.extraGroups.vboxusers.members = ["matteo"];
 
   #fonts.packages = with pkgs; [ nerdfonts ];
   fonts.packages = [
