@@ -244,6 +244,7 @@ in {
       calibre
       rnote
       arduino-ide
+      fritzing # cad for circuits
       zellij
       charm-freeze
 
